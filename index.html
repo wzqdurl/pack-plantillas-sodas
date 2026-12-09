@@ -49,14 +49,38 @@
   .honesto h2::after{background:var(--mostaza)}
   .honesto p{font-family:system-ui,-apple-system,sans-serif;font-size:15px;color:#D8E2D5;margin-top:12px}
   footer{border-top:3px solid var(--verde);margin-top:56px;padding:22px 0 40px;font-family:system-ui,-apple-system,sans-serif;font-size:13px;color:var(--gris);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-  @media (max-width:560px){.hero{padding-top:36px}.honesto{padding:20px}}
+  .crypto-pay{background:#fff;border:2px solid var(--verde);border-radius:14px;padding:26px 28px;margin:44px 0 0;text-align:left}
+  .crypto-pay h2{font-size:26px}
+  .crypto-pay p.sub2{font-family:system-ui,-apple-system,sans-serif;font-size:15px;color:var(--gris);margin-top:12px}
+  .crypto-addr{margin-top:18px;display:grid;gap:10px}
+  .crypto-addr .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;border:1px solid var(--linea);border-radius:10px;padding:10px 12px;background:var(--crema)}
+  .crypto-addr .tag{font-family:system-ui,-apple-system,sans-serif;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--terracota);white-space:nowrap}
+  .crypto-addr code{font-family:ui-monospace,Menlo,monospace;font-size:12px;word-break:break-all;flex:1;min-width:180px}
+  .copy{font-family:system-ui,-apple-system,sans-serif;font-size:13px;font-weight:700;border:1.5px solid var(--verde);border-radius:999px;padding:6px 14px;background:transparent;color:var(--verde);cursor:pointer}
+  .copy.done{background:var(--verde);color:#fff}
+  .crypto-steps{font-family:system-ui,-apple-system,sans-serif;font-size:15px;margin:18px 0 0 20px;color:var(--verde)}
+  .crypto-steps li{padding:4px 0}
+  .crypto-verify{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .crypto-verify input{flex:1;min-width:220px;font-family:ui-monospace,Menlo,monospace;font-size:14px;padding:12px 14px;border:1.5px solid var(--verde);border-radius:10px;background:var(--crema);color:var(--verde)}
+  .crypto-verify button{font-family:system-ui,-apple-system,sans-serif;font-size:15px;font-weight:700;border:none;border-radius:999px;padding:12px 24px;background:var(--terracota);color:#fff;cursor:pointer}
+  .crypto-verify button:disabled{opacity:.55;cursor:wait}
+  .crypto-status{font-family:system-ui,-apple-system,sans-serif;font-size:14px;margin-top:12px;min-height:20px}
+  .crypto-status.ok{color:#1C6B3C;font-weight:700}
+  .crypto-status.err{color:#A93226}
+  .crypto-status.busy{color:var(--gris)}
+  .crypto-dl{margin-top:16px;border-top:2px solid var(--mostaza);padding-top:16px}
+  .crypto-dl b{font-family:system-ui,-apple-system,sans-serif;font-size:15px;color:#1C6B3C}
+  .crypto-dl p{font-family:system-ui,-apple-system,sans-serif;font-size:14px;color:var(--gris);margin:6px 0 12px}
+  .crypto-dl a.btn{display:inline-block;text-decoration:none;font-family:system-ui,-apple-system,sans-serif;font-weight:700;font-size:15px;border-radius:999px;padding:12px 24px;background:var(--verde);color:#fff}
+  .crypto-pay .fine{font-family:system-ui,-apple-system,sans-serif;font-size:13px;color:var(--gris);margin-top:16px}
+  @media (max-width:560px){.hero{padding-top:36px}.honesto{padding:20px}.crypto-pay{padding:20px}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
     <div class="marca">COSTEA <span>·</span> Plantillas</div>
-    <div class="etiqueta">La tienda abre pronto</div>
+    <div class="etiqueta">Ya podés pagar con USDT / USDC</div>
   </header>
 
   <div class="hero">
@@ -64,16 +88,41 @@
     <p class="sub">Posts e historias listos para publicar en Instagram y Facebook: menú del día, combos, desayuno, almuerzo, cena, frescos y más. En español, con precios en colones. Solo subís la imagen y ponés tu precio real y tu WhatsApp en la descripción.</p>
     <div class="precio"><b>$5</b><span>pago único · las 30 plantillas</span></div>
     <div class="cta-row">
-      <a class="btn btn-pri" href="mailto:costea.cr@proton.me?subject=Av%C3%ADsame%20cuando%20abra%20la%20tienda%20del%20pack&amp;body=Hola%2C%20quiero%20que%20me%20avisen%20cuando%20est%C3%A9%20a%20la%20venta%20el%20pack%20de%2030%20plantillas%20para%20sodas.">Avísame cuando abra la tienda</a>
+      <a class="btn btn-pri" href="#pago-cripto">Pagar con USDT / USDC — $5</a>
       <a class="btn btn-sec" href="#contenido">Ver las 30 plantillas</a>
     </div>
-    <p class="nota">Sin suscripción. Sin cuenta que crear. Te avisamos por correo cuando esté a la venta.</p>
+    <p class="nota">Pago único de $5 en cripto, entrega inmediata. Sin suscripción. Sin cuenta que crear.</p>
   </div>
 
   <figure>
     <img src="preview-hero.png" alt="Seis plantillas destacadas del pack: menú del día, combo familiar, reseña, desayuno, frescos y cena" width="1200" height="1200">
     <figcaption>Seis de las 30 plantillas del pack, tal como se ven al publicarlas.</figcaption>
   </figure>
+
+  <div class="crypto-pay" id="pago-cripto">
+    <h2>Pagá con <em style="color:var(--terracota);font-style:normal">USDT o USDC</em> — 5 USDT</h2>
+    <p class="sub2">Mismo precio, pago único. Mandás exactamente <b>5 USDT</b> (red TRON) o <b>5 USDC</b> (red Solana) a la dirección que corresponda y después pegás el hash de la transacción para verificarlo. En cuanto la red confirma el pago, el pack se descarga al momento.</p>
+    <div class="crypto-addr">
+      <div class="row"><span class="tag">USDT · TRON</span><code id="addr-tron">TRXgvC2ESDAE2QsAEbVNYPSKa4qX2mhUQs</code><button class="copy" type="button" data-copy="addr-tron">Copiar</button></div>
+      <div class="row"><span class="tag">USDC · Solana</span><code id="addr-sol">9RVRGC3GJ6Kq1EN972x6RGKARSR77npDgcwhAVfBmhpV</code><button class="copy" type="button" data-copy="addr-sol">Copiar</button></div>
+    </div>
+    <ol class="crypto-steps">
+      <li>Copiá la dirección de la red que vas a usar (TRON para USDT, Solana para USDC).</li>
+      <li>Mandá exactamente 5 USDT o 5 USDC desde tu billetera o exchange.</li>
+      <li>Pegá abajo el hash (TRON) o la firma (Solana) de la transacción y tocá «Verificar pago».</li>
+    </ol>
+    <div class="crypto-verify">
+      <input id="tx-hash" type="text" placeholder="Hash de la transacción" autocomplete="off" spellcheck="false" aria-label="Hash de la transacción">
+      <button id="verify-btn" type="button">Verificar pago</button>
+    </div>
+    <p class="crypto-status" id="crypto-status" role="status"></p>
+    <div class="crypto-dl" id="crypto-dl" hidden>
+      <b>✓ Pago confirmado: 5 USDT/USDC recibidos.</b>
+      <p>El pack es tuyo. Descargá las 30 plantillas ahora:</p>
+      <a class="btn" href="pack-30-plantillas-sodas.zip" download>Descargar el pack (ZIP)</a>
+    </div>
+    <p class="fine">El pago con USDT/USDC va directo a la billetera de COSTEA y se verifica en la red pública, sin intermediarios. El pago con tarjeta estará disponible cuando abra la tienda.</p>
+  </div>
 
   <section id="contenido">
     <h2>¿Qué trae el pack?</h2>
@@ -111,10 +160,10 @@
   </div>
 
   <div class="hero" style="padding-top:40px">
-    <h2 style="font-size:26px">¿Te aviso cuando abra?</h2>
-    <p class="sub">Dejanos tu correo y te escribimos apenas el pack esté a la venta por $5.</p>
+    <h2 style="font-size:26px">¿Preferís pagar con tarjeta?</h2>
+    <p class="sub">El pago con tarjeta llega cuando abra la tienda. Mientras tanto, el pack ya se puede comprar con USDT o USDC arriba, por $5, con entrega inmediata.</p>
     <div class="cta-row">
-      <a class="btn btn-pri" href="mailto:costea.cr@proton.me?subject=Av%C3%ADsame%20cuando%20abra%20la%20tienda%20del%20pack&amp;body=Hola%2C%20quiero%20que%20me%20avisen%20cuando%20est%C3%A9%20a%20la%20venta%20el%20pack%20de%2030%20plantillas%20para%20sodas.">Avísame cuando abra la tienda</a>
+      <a class="btn btn-pri" href="mailto:costea.cr@proton.me?subject=Av%C3%ADsame%20cuando%20abra%20el%20pago%20con%20tarjeta%20del%20pack&amp;body=Hola%2C%20quiero%20que%20me%20avisen%20cuando%20se%20pueda%20pagar%20con%20tarjeta%20el%20pack%20de%2030%20plantillas%20para%20sodas.">Avísame cuando abra el pago con tarjeta</a>
     </div>
   </div>
 
@@ -123,5 +172,109 @@
     <span>costea.cr@proton.me</span>
   </footer>
 </div>
+<script>
+(function(){
+  // --- Pago con USDT / USDC: verificación en el cliente contra la API
+  // pública de la red. Sin servidor, sin llaves. La descarga se revela
+  // solo si la red confirma 5 USDT/USDC a la dirección de COSTEA. ---
+  var USDT_TRON = 'TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t';
+  var USDC_MINT = 'EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v';
+  var PRECIO_UNIDADES = 5000000; // 5 USDT/USDC, 6 decimales
+  var TRON_ADDR = 'TRXgvC2ESDAE2QsAEbVNYPSKa4qX2mhUQs';
+  var SOL_ADDR = '9RVRGC3GJ6Kq1EN972x6RGKARSR77npDgcwhAVfBmhpV';
+  var B58 = '123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz';
+  function tronHex20(addr){
+    var n = 0n;
+    for (var i = 0; i < addr.length; i++) n = n * 58n + BigInt(B58.indexOf(addr[i]));
+    var bytes = [];
+    while (n > 0n) { bytes.unshift(Number(n & 0xffn)); n >>= 8n; }
+    while (bytes.length < 25) bytes.unshift(0);
+    var hex = '';
+    for (var j = 1; j < 21; j++) hex += ('0' + bytes[j].toString(16)).slice(-2);
+    return hex;
+  }
+  function verificarTronEventos(json){
+    var toHex = tronHex20(TRON_ADDR);
+    var evs = json.data || [];
+    for (var i = 0; i < evs.length; i++) {
+      var ev = evs[i];
+      if (ev.contract_address === USDT_TRON && ev.event_name === 'Transfer' && ev.result) {
+        var to = (ev.result.to || '').toLowerCase();
+        var value = parseInt(ev.result.value || '0', 10);
+        if (to === '0x' + toHex && value >= PRECIO_UNIDADES) return {ok: true, monto: value / 1e6};
+      }
+    }
+    return {ok: false};
+  }
+  function verificarSolanaTx(json){
+    var tx = json.result;
+    if (!tx) return {ok: false, motivo: 'No se encontró esa transacción en Solana.'};
+    if (tx.meta && tx.meta.err) return {ok: false, motivo: 'Esa transacción falló en la red.'};
+    var pre = (tx.meta && tx.meta.preTokenBalances) || [];
+    var post = (tx.meta && tx.meta.postTokenBalances) || [];
+    for (var i = 0; i < post.length; i++) {
+      var pb = post[i];
+      if (pb.mint === USDC_MINT && pb.owner === SOL_ADDR) {
+        var before = null;
+        for (var j = 0; j < pre.length; j++) if (pre[j].accountIndex === pb.accountIndex) before = pre[j];
+        var delta = BigInt(pb.uiTokenAmount.amount) - BigInt(before ? before.uiTokenAmount.amount : '0');
+        if (delta >= BigInt(PRECIO_UNIDADES)) return {ok: true, monto: Number(delta) / 1e6};
+      }
+    }
+    return {ok: false};
+  }
+  var txInput = document.getElementById('tx-hash'),
+      verifyBtn = document.getElementById('verify-btn'),
+      cryptoStatus = document.getElementById('crypto-status'),
+      cryptoDl = document.getElementById('crypto-dl');
+  function setStatus(msg, cls){ cryptoStatus.textContent = msg; cryptoStatus.className = 'crypto-status' + (cls ? ' ' + cls : ''); }
+  function fallbackCopy(el){
+    var r = document.createRange(); r.selectNodeContents(el);
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    try { document.execCommand('copy'); } catch (e) {}
+    s.removeAllRanges();
+  }
+  document.querySelectorAll('.copy').forEach(function(b){
+    b.addEventListener('click', function(){
+      var el = document.getElementById(b.getAttribute('data-copy'));
+      var done = function(){ b.textContent = 'Copiado ✓'; b.classList.add('done'); setTimeout(function(){ b.textContent = 'Copiar'; b.classList.remove('done'); }, 2000); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(el.textContent.trim()).then(done, function(){ fallbackCopy(el); done(); });
+      else { fallbackCopy(el); done(); }
+    });
+  });
+  if (verifyBtn) verifyBtn.addEventListener('click', function(){
+    var hash = (txInput.value || '').trim();
+    if (!hash) { setStatus('Pegá primero el hash de la transacción.', 'err'); return; }
+    verifyBtn.disabled = true;
+    setStatus('Verificando en la red… puede tardar unos segundos.', 'busy');
+    // TRON: hash de 64 hex. Solana: firma en base58 (87-88 caracteres).
+    var esTron = /^[0-9a-fA-F]{64}$/.test(hash);
+    var p;
+    if (esTron) {
+      p = fetch('https://api.trongrid.io/v1/transactions/' + hash + '/events')
+        .then(function(r){ if (!r.ok) throw new Error('TronGrid ' + r.status); return r.json(); })
+        .then(verificarTronEventos);
+    } else {
+      p = fetch('https://api.mainnet-beta.solana.com', {method: 'POST', headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({jsonrpc: '2.0', id: 1, method: 'getTransaction', params: [hash, {encoding: 'jsonParsed', maxSupportedTransactionVersion: 0}]})})
+        .then(function(r){ if (!r.ok) throw new Error('Solana RPC ' + r.status); return r.json(); })
+        .then(verificarSolanaTx);
+    }
+    p.then(function(res){
+      verifyBtn.disabled = false;
+      if (res.ok) {
+        setStatus('Pago confirmado: ' + res.monto + ' recibidos. ¡El pack es tuyo!', 'ok');
+        cryptoDl.hidden = false;
+        cryptoDl.scrollIntoView({behavior: 'smooth', block: 'nearest'});
+      } else {
+        setStatus(res.motivo || 'No se encontró un pago de 5 USDT/USDC a COSTEA con ese hash. Revisá que el hash esté completo y que la transacción ya esté confirmada en la red, y probá de nuevo en un minuto.', 'err');
+      }
+    }).catch(function(err){
+      verifyBtn.disabled = false;
+      setStatus('No se pudo consultar la red (' + err.message + '). Probá de nuevo en un minuto.', 'err');
+    });
+  });
+})();
+</script>
 </body>
 </html>
