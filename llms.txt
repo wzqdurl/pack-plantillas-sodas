@@ -1,0 +1,9 @@
+# COSTEA — Pack de 30 plantillas para sodas y restaurantes
+
+> 30 diseños listos para publicar en Instagram y Facebook (15 posts 1080×1080 y 15 historias 1080×1920, en 13 categorías: menú del día, combos, desayuno, almuerzo, cena, frescos y más), en español y con precios de ejemplo en colones. No son plantillas editables de Canva: son imágenes terminadas; el precio real y el WhatsApp del negocio van en la descripción del post. Pago único. Hoy se puede comprar con 5 USDT (red TRON) o 5 USDC (red Solana); la descarga del ZIP se libera al verificarse el pago en la red pública. El pago con tarjeta todavía no está activo.
+
+## Producto
+- [Pack de 30 plantillas para sodas y restaurantes](https://wzqdurl.github.io/pack-plantillas-sodas/): ZIP con los 30 diseños en PNG + guía breve de uso, pago único de 5 USDT/USDC hoy, entrega inmediata tras verificar el pago.
+
+## Relacionado
+- [Kit de Costos y Precios para Sodas y Restaurantes](https://costea.pages.dev/): plantilla de Excel (7 hojas, en colones) + guía PDF para costear cada plato, poner precios por food cost y calcular el punto de equilibrio; 15 USDT/USDC hoy, con 10 guías gratuitas y una hoja de costeo gratis.
